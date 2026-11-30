@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNO: LOOP & PLAY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HOME SCREEN -->
+    <div class="container" id="homeScreen">
+
+        <div class="floating-cards" aria-hidden="true">
+            <div class="float-card float-red">7</div>
+            <div class="float-card float-blue">2</div>
+            <div class="float-card float-yellow">5</div>
+            <div class="float-card float-green">9</div>
+            <div class="float-card float-wild">★</div>
+        </div>
+
+        <div class="home-content">
+
+            <div class="game-label">✦ THE ULTIMATE CARD GAME ✦</div>
+
+            <header class="home-header">
+                <h1 class="home-title">
+                    UNO
+                    <span>LOOP & PLAY</span>
+                </h1>
+
+                <p class="home-subtitle">
+                    Shuffle the fun. Play your strategy.
+                </p>
+            </header>
+
+            <div class="cards">
+                <div class="card red">7</div>
+                <div class="card blue">2</div>
+                <div class="card yellow">5</div>
+                <div class="card green">9</div>
+            </div>
+
+            <div class="home-tagline">
+                <span>⚡</span> READY FOR THE BATTLE? <span>⚡</span>
+            </div>
+
+            <div class="menu">
+                <button id="playBtn" class="home-play-btn">
+                    🎮 PLAY GAME
+                </button>
+
+                <button id="rulesBtn" class="secondary home-rules-btn">
+                    📖 HOW TO PLAY
+                </button>
+            </div>
+
+            <footer class="home-footer">
+                <p>✦ Designed for endless fun ✦</p>
+                <span>UNO: LOOP & PLAY</span>
+            </footer>
+
+        </div>
+    </div>
+
+
+    <!-- PLAYER SETUP SCREEN -->
+    <div class="setup-container hidden" id="setupScreen">
+
+        <h1>PLAYER SETUP</h1>
+        <p class="subtitle">Get ready for the ultimate card battle!</p>
+
+        <label for="playerCount">Number of Players</label>
+
+        <select id="playerCount">
+            <option value="2">2 Players</option>
+            <option value="3">3 Players</option>
+            <option value="4">4 Players</option>
+        </select>
+
+        <div id="playerFields"></div>
+
+        <div class="setup-buttons">
+            <button id="startGameBtn">START GAME</button>
+            <button id="backBtn" class="secondary">BACK</button>
+        </div>
+
+    </div>
+
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="game-screen hidden">
+
+        <header class="game-header">
+            <h1>UNO <span>LOOP & PLAY</span></h1>
+            <p id="turnText">Waiting for game...</p>
+        </header>
+
+
+        <!-- SCOREBOARD -->
+        <div class="scoreboard-container">
+
+            <h2>🏆 SCOREBOARD</h2>
+
+            <div id="scoreboardArea" class="scoreboard-area">
+                <p>Scores will appear here</p>
+            </div>
+
+        </div>
+
+
+        <div class="game-table">
+
+            <div class="opponents" id="opponentsArea">
+                <!-- Opponent cards will appear here -->
+            </div>
+
+            <div class="center-area">
+
+                <div class="deck-area">
+
+                    <div>
+                        <h3>DRAW PILE</h3>
+                        <div class="uno-back">UNO</div>
+                    </div>
+
+                    <div>
+                        <h3>DISCARD PILE</h3>
+                        <div class="discard-card red">7</div>
+                    </div>
+
+                </div>
+
+                <p id="currentColor">Current Color: Red</p>
+
+            </div>
+
+            <div class="my-hand">
+
+                <h2 id="myPlayerName">Your Cards</h2>
+
+                <div class="hand-cards" id="myCards">
+                    <div class="playing-card red">2</div>
+                    <div class="playing-card blue">5</div>
+                    <div class="playing-card yellow">8</div>
+                    <div class="playing-card green">3</div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="game-actions">
+
+            <button id="drawBtn">DRAW CARD</button>
+
+            <button id="unoBtn" class="uno-button">
+                UNO!
+            </button>
+
+            <button id="exitBtn" class="secondary">
+                EXIT GAME
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
